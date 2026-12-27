@@ -1,0 +1,11 @@
+name: Something changed, or a bug
+description: The copy looks different, doesn't open, or sheetslim stopped
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "Paste the output of --check. Never attach private files." }
+    validations: { required: true }
+  - type: input
+    id: app
+    attributes: { label: "Program and version you opened it with, for example Excel 365 on Windows" }

@@ -1,0 +1,22 @@
+{
+  "name": "sheetslim",
+  "version": "0.1.0",
+  "description": "Why is my Excel file so big? Finds the reason and removes formatting on empty cells, without touching your data. Runs in the browser or as a command.",
+  "type": "module",
+  "bin": { "sheetslim": "src/cli.js" },
+  "exports": "./src/index.js",
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "esbuild docs/worker-source.js --bundle --minify --format=iife --outfile=docs/worker.js"
+  },
+  "keywords": ["excel", "xlsx", "xlsm", "reduce-file-size", "excel-too-large", "excel-slow", "used-range", "compress", "spreadsheet", "cli", "browser"],
+  "author": "Niamat Ullah (https://github.com/naimatullah32)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/naimatullah32/sheetslim.git" },
+  "homepage": "https://github.com/naimatullah32/sheetslim#readme",
+  "bugs": "https://github.com/naimatullah32/sheetslim/issues",
+  "dependencies": { "fflate": "^0.8.2" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
